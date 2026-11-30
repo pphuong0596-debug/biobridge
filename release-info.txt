@@ -1,0 +1,24 @@
+﻿=============================================
+BIOBRIDGE DEPLOY METADATA (STEP 27E73)
+=============================================
+Build Step: 27E73
+Release: Biology 12 Full Curriculum (10 Available / 0 Coming Soon)
+Source: app/
+Generated: 2026-11-30 09:40:39 +07:00
+Platform Routing: Client-side Hash Router (#/...)
+Target: Static Web Server / Offline Local-First / Netlify Drop Root
+Available Topics (10):
+  1. DNA Replication (dna-replication)
+  2. Gene Structure & Genome (gene-structure-genome)
+  3. RNA & Transcription (rna-transcription)
+  4. Genetic Code (genetic-code)
+  5. Translation (translation)
+  6. Gene Regulation (gene-regulation)
+  7. Gene Mutation (gene-mutation)
+  8. Chromosome Structure (chromosome)
+  9. Chromosome Mutation (chromosome-mutation)
+  10. Mendelian Genetics (mendelian-genetics)
+Coming Soon: 0
+Quality Gate Status: ALL GATES PASSED (Master Audit 127/127)
+Architecture: Pure Vanilla HTML5/CSS3/ES6+, Zero-Build, Local-First, Offline-First
+=============================================

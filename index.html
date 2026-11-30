@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BioBridge – Biology Learning Platform</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M7 6C9 10 14 13 16 16C18 19 23 22 25 26' stroke='%231F6B3B' stroke-width='3'/><path d='M25 6C23 10 18 13 16 16C14 19 9 22 7 26' stroke='%231F6B3B' stroke-width='3'/></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="app-root">
+    <!-- Reusable Global Header -->
+    <header id="global-header-container" class="global-header"></header>
+
+    <!-- Main Viewport rendered dynamically by Router -->
+    <main id="main-content" role="main"></main>
+  </div>
+
+  <!-- Traditional Local Scripts (No external CDN, No fetch CORS issues) -->
+  <script src="js/data.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/visual-standard.js"></script>
+  <script src="topics/dna-replication/dna-replication.visuals.js"></script>
+  <script src="topics/gene-expression/gene-expression.data.js"></script>
+  <script src="topics/gene-expression/gene-expression.visuals.js"></script>
+  <script src="topics/gene-expression/gene-expression.views.js"></script>
+  <!-- Visual Lab V2 Engine & Architecture -->
+  <script src="js/visual-lab/visual-lab.state.js"></script>
+  <script src="js/visual-lab/visual-lab.interactions.js"></script>
+  <script src="js/visual-lab/visual-lab.ui.js"></script>
+  <script src="js/visual-lab/visual-lab.engine.js"></script>
+  <script src="topics/dna-replication/dna-visual-lab.config.js"></script>
+  <script src="topics/dna-replication/dna-visual-lab.scene.js"></script>
+  <script src="topics/gene-expression/gene-visual-lab.config.js"></script>
+  <script src="topics/gene-expression/gene-visual-lab.scene.js"></script>
+  <!-- Gene & Genetic Information Flow Cluster (Step 27E24) -->
+  <script src="topics/gene-information-flow/gene-cluster.data.js"></script>
+  <script src="topics/gene-information-flow/gene-cluster.visuals.js"></script>
+  <script src="topics/gene-information-flow/gene-cluster.labs.js"></script>
+  <script src="topics/gene-information-flow/gene-cluster.views.js"></script>
+  <!-- Step 27E27: Topic 1 — Gene Structure & Genome -->
+  <script src="topics/gene-structure-genome/gene-structure-genome.data.js"></script>
+  <script src="topics/gene-structure-genome/gene-structure-genome.visuals.js"></script>
+  <script src="topics/gene-structure-genome/gene-structure-genome.lab.js"></script>
+  <script src="topics/gene-structure-genome/gene-structure-genome.views.js"></script>
+  <!-- Step 27E33: Topic 2 — RNA & Transcription -->
+  <script src="topics/rna-transcription/rna-transcription.data.js"></script>
+  <script src="topics/rna-transcription/rna-transcription.visuals.js"></script>
+  <script src="topics/rna-transcription/rna-transcription.lab.js"></script>
+  <script src="topics/rna-transcription/rna-transcription.views.js"></script>
+  <!-- Step 27E61: Topic 4 — Genetic Code -->
+  <script src="topics/genetic-code/genetic-code.data.js"></script>
+  <script src="topics/genetic-code/genetic-code.visuals.js"></script>
+  <script src="topics/genetic-code/genetic-code.lab.js"></script>
+  <script src="topics/genetic-code/genetic-code.views.js"></script>
+  <!-- Step 27E67B: SGK Content Source Packages (Batch 7 Topics) -->
+  <script src="topics/translation/translation.data.js"></script>
+  <script src="topics/translation/translation.visuals.js"></script>
+  <script src="topics/translation/translation.lab.js"></script>
+  <script src="topics/translation/translation.practice.js"></script>
+  <script src="topics/gene-regulation/gene-regulation.data.js"></script>
+  <script src="topics/gene-regulation/gene-regulation.visuals.js"></script>
+  <script src="topics/gene-regulation/gene-regulation.lab.js"></script>
+  <script src="topics/gene-regulation/gene-regulation.practice.js"></script>
+  <script src="topics/gene-mutation/gene-mutation.data.js"></script>
+  <script src="topics/gene-mutation/gene-mutation.visuals.js"></script>
+  <script src="topics/gene-mutation/gene-mutation.lab.js"></script>
+  <script src="topics/gene-mutation/gene-mutation.practice.js"></script>
+  <script src="topics/chromosome/chromosome.data.js"></script>
+  <script src="topics/chromosome/chromosome.visuals.js"></script>
+  <script src="topics/chromosome/chromosome.lab.js"></script>
+  <script src="topics/chromosome/chromosome.practice.js"></script>
+  <script src="topics/chromosome-mutation/chromosome-mutation.data.js"></script>
+  <script src="topics/chromosome-mutation/chromosome-mutation.visuals.js"></script>
+  <script src="topics/chromosome-mutation/chromosome-mutation.lab.js"></script>
+  <script src="topics/chromosome-mutation/chromosome-mutation.practice.js"></script>
+  <script src="topics/mendelian-genetics/mendelian-genetics.data.js"></script>
+  <script src="topics/mendelian-genetics/mendelian-genetics.visuals.js"></script>
+  <script src="topics/mendelian-genetics/mendelian-genetics.lab.js"></script>
+  <script src="topics/mendelian-genetics/mendelian-genetics.practice.js"></script>
+  <script src="js/platform-data.js"></script>
+  <script src="js/platform.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
